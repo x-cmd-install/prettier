@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.10.1` (2026-11-12)
-- **Last commit**: 2026-12-02
+- **Latest**: `3.10.2` (2026-12-03)
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 52,489 · **Forks**: 5,071 · **Open issues**: 7,419 · **Contributors**: 841
+- **Stars**: 52,491 · **Forks**: 5,067 · **Open issues**: 7,419 · **Contributors**: 841
 
 ## Totals (cumulative)
 
-- **Releases**: 150 · **Merged PRs**: 10621 · **Open PRs**: 361 · **Closed issues**: 6274 · **Open issues**: 1145 · **Commits**: 12186
+- **Releases**: 151 · **Merged PRs**: 10625 · **Open PRs**: 361 · **Closed issues**: 6274 · **Open issues**: 1145 · **Commits**: 12201
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 108 | 64 | 16 | 12 | 163 |
-| last60d | 2026-10-04 | 3 | 212 | 97 | 25 | 18 | 321 |
-| 90d | 2026-09-04 | 6 | 324 | 125 | 55 | 33 | 497 |
-| last180d | 2026-06-06 | 14 | 746 | 149 | 126 | 47 | 1103 |
-| 360d | 2025-12-08 | 18 | 1265 | 172 | 238 | 97 | 1778 |
-| last720d | 2024-12-13 | 30 | 2262 | 190 | 487 | 214 | 2511 |
+| 30d | 2026-11-04 | 3 | 108 | 65 | 15 | 12 | 181 |
+| last60d | 2026-10-05 | 4 | 213 | 96 | 25 | 18 | 339 |
+| 90d | 2026-09-05 | 7 | 327 | 125 | 54 | 33 | 515 |
+| last180d | 2026-06-07 | 15 | 748 | 149 | 126 | 47 | 1121 |
+| 360d | 2025-12-09 | 19 | 1263 | 172 | 238 | 95 | 1796 |
+| last720d | 2024-12-14 | 31 | 2266 | 190 | 486 | 213 | 2526 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:14:36Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:46:49Z._
