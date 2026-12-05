@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 52,491 · **Forks**: 5,067 · **Open issues**: 7,419 · **Contributors**: 841
+- **Stars**: 52,494 · **Forks**: 5,071 · **Open issues**: 7,420 · **Contributors**: 841
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 10625 · **Open PRs**: 361 · **Closed issues**: 6274 · **Open issues**: 1145 · **Commits**: 12201
+- **Releases**: 151 · **Merged PRs**: 10625 · **Open PRs**: 363 · **Closed issues**: 6274 · **Open issues**: 1146 · **Commits**: 12201
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 108 | 65 | 15 | 12 | 181 |
-| last60d | 2026-10-05 | 4 | 213 | 96 | 25 | 18 | 339 |
-| 90d | 2026-09-05 | 7 | 327 | 125 | 54 | 33 | 515 |
-| last180d | 2026-06-07 | 15 | 748 | 149 | 126 | 47 | 1121 |
-| 360d | 2025-12-09 | 19 | 1263 | 172 | 238 | 95 | 1796 |
-| last720d | 2024-12-14 | 31 | 2266 | 190 | 486 | 213 | 2526 |
+| 30d | 2026-11-05 | 3 | 100 | 70 | 15 | 13 | 181 |
+| last60d | 2026-10-06 | 4 | 211 | 99 | 25 | 19 | 339 |
+| 90d | 2026-09-06 | 7 | 326 | 128 | 54 | 34 | 515 |
+| last180d | 2026-06-08 | 15 | 729 | 150 | 125 | 48 | 1121 |
+| 360d | 2025-12-10 | 19 | 1257 | 174 | 235 | 96 | 1796 |
+| last720d | 2024-12-15 | 31 | 2266 | 192 | 486 | 213 | 2526 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:46:49Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:07:10Z._
