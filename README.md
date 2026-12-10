@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.10.2` (2026-12-03)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 52,804 · **Forks**: 5,122 · **Open issues**: 7,425 · **Contributors**: 842
+- **Stars**: 52,800 · **Forks**: 5,119 · **Open issues**: 7,426 · **Contributors**: 842
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 10637 · **Open PRs**: 370 · **Closed issues**: 6279 · **Open issues**: 1146 · **Commits**: 12213
+- **Releases**: 151 · **Merged PRs**: 10643 · **Open PRs**: 374 · **Closed issues**: 6280 · **Open issues**: 1146 · **Commits**: 12219
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 96 | 76 | 14 | 14 | 127 |
-| last60d | 2026-10-10 | 4 | 202 | 105 | 27 | 20 | 295 |
-| 90d | 2026-09-10 | 7 | 318 | 129 | 54 | 34 | 473 |
-| last180d | 2026-06-12 | 14 | 727 | 157 | 126 | 48 | 1099 |
-| 360d | 2025-12-14 | 19 | 1259 | 181 | 235 | 98 | 1789 |
-| last720d | 2024-12-19 | 31 | 2272 | 199 | 485 | 214 | 2532 |
+| 30d | 2026-11-10 | 3 | 92 | 80 | 15 | 14 | 133 |
+| last60d | 2026-10-11 | 3 | 208 | 109 | 28 | 20 | 301 |
+| 90d | 2026-09-11 | 7 | 319 | 132 | 53 | 34 | 479 |
+| last180d | 2026-06-13 | 14 | 729 | 159 | 127 | 48 | 1105 |
+| 360d | 2025-12-15 | 19 | 1265 | 185 | 235 | 97 | 1795 |
+| last720d | 2024-12-20 | 31 | 2277 | 203 | 485 | 214 | 2538 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:56:39Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:16:50Z._
