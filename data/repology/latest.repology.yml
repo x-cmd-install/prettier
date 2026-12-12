@@ -1,36 +1,11 @@
-- repo: manjaro_stable
-  subrepo: extra
+- repo: pacstall
   srcname: prettier
   binname: prettier
   visiblename: prettier
-  version: 3.8.1
-  origversion: 3.8.1-1
+  version: 3.9.5
+  origversion: 3.9.5-1
   status: outdated
   summary: An opinionated code formatter
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: prettier
-  binname: prettier
-  visiblename: prettier
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: outdated
-  summary: An opinionated code formatter
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: prettier
-  binname: prettier
-  visiblename: prettier
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: outdated
-  summary: An opinionated code formatter
-  licenses:
-    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: prettier
@@ -77,6 +52,32 @@
   visiblename: prettier-doc
   version: 3.8.3
   origversion: 3.8.3-r0
+  status: outdated
+  summary: Opinionated code formatter (documentation)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: prettier
+  binname: prettier
+  visiblename: prettier
+  version: 3.8.4
+  origversion: 3.8.4-r0
+  status: outdated
+  summary: Opinionated code formatter
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: prettier
+  binname: prettier-doc
+  visiblename: prettier-doc
+  version: 3.8.4
+  origversion: 3.8.4-r0
   status: outdated
   summary: Opinionated code formatter (documentation)
   maintainers:
@@ -138,7 +139,7 @@
 - repo: homebrew
   srcname: prettier
   visiblename: prettier
-  version: 3.10.1
+  version: 3.10.2
   origversion: null
   status: newest
   summary: Code formatter for JavaScript, CSS, JSON, GraphQL, Markdown, YAML
@@ -149,12 +150,45 @@
   origversion: null
   status: rolling
   summary: Code formatter for JavaScript, CSS, JSON, GraphQL, Markdown, YAML
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: prettier
+  binname: prettier
+  visiblename: prettier
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: outdated
+  summary: An opinionated code formatter
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: prettier
+  binname: prettier
+  visiblename: prettier
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: outdated
+  summary: An opinionated code formatter
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: prettier
+  binname: prettier
+  visiblename: prettier
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: outdated
+  summary: An opinionated code formatter
+  licenses:
+    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-prettier
   binname: mingw-w64-clang-x86_64-prettier
   visiblename: mingw-w64-clang-x86_64-prettier
-  version: 3.9.10
-  origversion: 3.9.10-1
+  version: 3.10.1
+  origversion: 3.10.1-1
   status: outdated
   summary: An opinionated code formatter (mingw-w64)
   licenses:
@@ -163,8 +197,8 @@
   srcname: mingw-w64-prettier
   binname: mingw-w64-clang-aarch64-prettier
   visiblename: mingw-w64-clang-aarch64-prettier
-  version: 3.9.10
-  origversion: 3.9.10-1
+  version: 3.10.1
+  origversion: 3.10.1-1
   status: outdated
   summary: An opinionated code formatter (mingw-w64)
   licenses:
@@ -173,8 +207,8 @@
   srcname: mingw-w64-prettier
   binname: mingw-w64-ucrt-x86_64-prettier
   visiblename: mingw-w64-ucrt-x86_64-prettier
-  version: 3.9.10
-  origversion: 3.9.10-1
+  version: 3.10.1
+  origversion: 3.10.1-1
   status: outdated
   summary: An opinionated code formatter (mingw-w64)
   licenses:
@@ -281,7 +315,7 @@
     - s0ands0@digital-mercenaries.com
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: prettier
   visiblename: prettier
   version: 3.9.10
@@ -293,23 +327,16 @@
     - s0ands0@digital-mercenaries.com
   licenses:
     - MIT
-- repo: pacstall
+- repo: nix_unstable
   srcname: prettier
-  binname: prettier
   visiblename: prettier
-  version: 3.9.5
-  origversion: 3.9.5-1
+  version: 3.10.1
+  origversion: null
   status: outdated
-  summary: An opinionated code formatter
-- repo: parabola
-  subrepo: extra
-  srcname: prettier
-  binname: prettier
-  visiblename: prettier
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: outdated
-  summary: An opinionated code formatter
+  summary: Code formatter
+  maintainers:
+    - victor@engmark.name
+    - s0ands0@digital-mercenaries.com
   licenses:
     - MIT
 - repo: spack
