@@ -47,22 +47,33 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 52,807 · **Forks**: 5,122 · **Open issues**: 7,427 · **Contributors**: 842
+- **Stars**: 52,808 · **Forks**: 5,095 · **Open issues**: 7,430 · **Contributors**: 842
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 10644 · **Open PRs**: 376 · **Closed issues**: 6280 · **Open issues**: 1147 · **Commits**: 12220
+- **Releases**: 151 · **Merged PRs**: 10644 · **Open PRs**: 383 · **Closed issues**: 6281 · **Open issues**: 1149 · **Commits**: 12220
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 92 | 78 | 15 | 14 | 134 |
-| last60d | 2026-10-12 | 3 | 206 | 111 | 28 | 21 | 302 |
-| 90d | 2026-09-12 | 7 | 312 | 133 | 52 | 35 | 480 |
-| last180d | 2026-06-14 | 14 | 730 | 161 | 127 | 49 | 1106 |
-| 360d | 2025-12-16 | 19 | 1260 | 187 | 234 | 98 | 1796 |
-| last720d | 2024-12-21 | 31 | 2278 | 205 | 485 | 215 | 2538 |
+| 30d | 2026-11-12 | 2 | 84 | 83 | 14 | 16 | 134 |
+| last60d | 2026-10-13 | 3 | 201 | 117 | 29 | 23 | 302 |
+| 90d | 2026-09-13 | 7 | 309 | 139 | 51 | 34 | 480 |
+| last180d | 2026-06-15 | 14 | 705 | 168 | 126 | 51 | 1106 |
+| 360d | 2025-12-17 | 19 | 1260 | 194 | 234 | 100 | 1796 |
+| last720d | 2024-12-22 | 31 | 2278 | 212 | 485 | 217 | 2533 |
+
+## Distribution status
+
+Reported by **30** distros on [repology.org](https://repology.org/project/prettier). **1** are ✅ on the latest upstream release, **28** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `3.8.1` | ⚠️ outdated |
+| Homebrew | `3.10.2` | ✅ latest |
+| Nix unstable | `3.10.1` | ⚠️ outdated |
+| Alpine edge | `3.8.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +84,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:47:57Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:30:01Z._
