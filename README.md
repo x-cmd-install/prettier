@@ -14,12 +14,12 @@ x install prettier
 
 ## Code insight
 
-Total: **154,761** lines of code across **6589** files in the top 5 languages.
+Total: **154,779** lines of code across **6592** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 119,599 | 14,268 | 17,564 | 5334 |
-| TypeScript | 11,969 | 1,360 | 1,926 | 694 |
+| JavaScript | 119,613 | 14,272 | 17,564 | 5335 |
+| TypeScript | 11,973 | 1,364 | 1,926 | 696 |
 | Css | 5,651 | 315 | 1,060 | 191 |
 | Html | 4,063 | 224 | 448 | 275 |
 | Sass | 2,642 | 141 | 441 | 95 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.10.2` (2026-12-03)
-- **Last commit**: 2026-12-13
+- **Latest**: `3.10.3` (2026-12-14)
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 52,809 · **Forks**: 5,083 · **Open issues**: 7,430 · **Contributors**: 845
+- **Stars**: 52,808 · **Forks**: 5,083 · **Open issues**: 7,430 · **Contributors**: 846
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 10651 · **Open PRs**: 381 · **Closed issues**: 6282 · **Open issues**: 1148 · **Commits**: 12227
+- **Releases**: 152 · **Merged PRs**: 10653 · **Open PRs**: 384 · **Closed issues**: 6282 · **Open issues**: 1148 · **Commits**: 12238
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 89 | 81 | 14 | 15 | 115 |
-| last60d | 2026-10-14 | 3 | 208 | 113 | 30 | 22 | 282 |
-| 90d | 2026-09-14 | 7 | 311 | 135 | 52 | 33 | 422 |
-| last180d | 2026-06-16 | 14 | 702 | 166 | 125 | 50 | 1048 |
-| 360d | 2025-12-18 | 19 | 1266 | 192 | 234 | 99 | 1789 |
-| last720d | 2024-12-23 | 31 | 2285 | 210 | 486 | 216 | 2540 |
+| 30d | 2026-11-14 | 2 | 87 | 83 | 14 | 14 | 129 |
+| last60d | 2026-10-15 | 4 | 202 | 115 | 28 | 22 | 296 |
+| 90d | 2026-09-15 | 8 | 303 | 138 | 50 | 33 | 436 |
+| last180d | 2026-06-17 | 15 | 701 | 169 | 125 | 50 | 1062 |
+| 360d | 2025-12-19 | 20 | 1267 | 195 | 234 | 98 | 1803 |
+| last720d | 2024-12-24 | 32 | 2287 | 213 | 486 | 216 | 2550 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:04:40Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:55:45Z._
