@@ -14,14 +14,14 @@ x install prettier
 
 ## Code insight
 
-Total: **154,805** lines of code across **6594** files in the top 5 languages.
+Total: **154,882** lines of code across **6608** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 119,600 | 14,273 | 17,608 | 5336 |
+| JavaScript | 119,656 | 14,327 | 17,653 | 5349 |
 | TypeScript | 11,981 | 1,364 | 1,926 | 697 |
 | Css | 5,651 | 315 | 1,060 | 191 |
-| Html | 4,065 | 224 | 448 | 275 |
+| Html | 4,072 | 224 | 448 | 276 |
 | Sass | 2,642 | 141 | 441 | 95 |
 
 ## OpenSSF Scorecard
@@ -43,37 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.10.3` (2026-12-14)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
-- **Stars**: 52,817 · **Forks**: 5,059 · **Open issues**: 7,431 · **Contributors**: 848
+- **Stars**: 52,820 · **Forks**: 5,061 · **Open issues**: 7,431 · **Contributors**: 848
 
 ## Totals (cumulative)
 
-- **Releases**: 152 · **Merged PRs**: 10676 · **Open PRs**: 384 · **Closed issues**: 6285 · **Open issues**: 1146 · **Commits**: 12260
+- **Releases**: 152 · **Merged PRs**: 10689 · **Open PRs**: 381 · **Closed issues**: 6284 · **Open issues**: 1147 · **Commits**: 12273
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 99 | 70 | 13 | 13 | 159 |
-| last60d | 2026-10-19 | 4 | 214 | 111 | 30 | 20 | 326 |
-| 90d | 2026-09-19 | 6 | 312 | 134 | 46 | 30 | 466 |
-| last180d | 2026-06-21 | 15 | 715 | 168 | 126 | 50 | 1092 |
-| 360d | 2025-12-23 | 20 | 1274 | 195 | 234 | 98 | 1833 |
-| last720d | 2024-12-28 | 32 | 2310 | 213 | 488 | 214 | 2572 |
-
-## Distribution status
-
-Reported by **30** distros on [repology.org](https://repology.org/project/prettier). **4** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `3.8.1` | ⚠️ outdated |
-| Homebrew | `3.10.3` | ✅ latest |
-| Nix unstable | `3.10.1` | ⚠️ outdated |
-| Alpine edge | `3.8.4` | ⚠️ outdated |
+| 30d | 2026-11-19 | 2 | 109 | 66 | 11 | 12 | 174 |
+| last60d | 2026-10-20 | 4 | 224 | 107 | 30 | 20 | 341 |
+| 90d | 2026-09-20 | 6 | 321 | 131 | 46 | 30 | 481 |
+| last180d | 2026-06-22 | 15 | 720 | 165 | 126 | 50 | 1107 |
+| 360d | 2025-12-24 | 20 | 1285 | 192 | 233 | 97 | 1848 |
+| last720d | 2024-12-29 | 32 | 2323 | 210 | 488 | 214 | 2585 |
 
 ## Improve this data
 
@@ -84,4 +73,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:00:23Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:20:04Z._
