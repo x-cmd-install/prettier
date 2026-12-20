@@ -14,11 +14,11 @@ x install prettier
 
 ## Code insight
 
-Total: **154,882** lines of code across **6608** files in the top 5 languages.
+Total: **154,881** lines of code across **6608** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 119,656 | 14,327 | 17,653 | 5349 |
+| JavaScript | 119,655 | 14,327 | 17,653 | 5349 |
 | TypeScript | 11,981 | 1,364 | 1,926 | 697 |
 | Css | 5,651 | 315 | 1,060 | 191 |
 | Html | 4,072 | 224 | 448 | 276 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 52,820 · **Forks**: 5,061 · **Open issues**: 7,431 · **Contributors**: 848
+- **Stars**: 52,823 · **Forks**: 5,061 · **Open issues**: 7,432 · **Contributors**: 848
 
 ## Totals (cumulative)
 
-- **Releases**: 152 · **Merged PRs**: 10689 · **Open PRs**: 381 · **Closed issues**: 6284 · **Open issues**: 1147 · **Commits**: 12273
+- **Releases**: 152 · **Merged PRs**: 10691 · **Open PRs**: 387 · **Closed issues**: 6284 · **Open issues**: 1148 · **Commits**: 12275
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 109 | 66 | 11 | 12 | 174 |
-| last60d | 2026-10-20 | 4 | 224 | 107 | 30 | 20 | 341 |
-| 90d | 2026-09-20 | 6 | 321 | 131 | 46 | 30 | 481 |
-| last180d | 2026-06-22 | 15 | 720 | 165 | 126 | 50 | 1107 |
-| 360d | 2025-12-24 | 20 | 1285 | 192 | 233 | 97 | 1848 |
-| last720d | 2024-12-29 | 32 | 2323 | 210 | 488 | 214 | 2585 |
+| 30d | 2026-11-20 | 2 | 105 | 71 | 10 | 12 | 137 |
+| last60d | 2026-10-21 | 4 | 222 | 112 | 30 | 21 | 328 |
+| 90d | 2026-09-21 | 6 | 320 | 135 | 46 | 31 | 454 |
+| last180d | 2026-06-23 | 15 | 711 | 170 | 123 | 49 | 1013 |
+| 360d | 2025-12-25 | 20 | 1287 | 198 | 233 | 97 | 1809 |
+| last720d | 2024-12-30 | 32 | 2325 | 216 | 488 | 215 | 2587 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:20:04Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:40:00Z._
