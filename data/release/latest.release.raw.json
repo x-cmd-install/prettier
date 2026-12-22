@@ -43,8 +43,8 @@
   "body": "- JavaScript: Fix extra semicolon after an ignored exported declaration ([#20716](https://github.com/prettier/prettier/pull/20716) by [@MIbtehajNasar](https://github.com/MIbtehajNasar), [#20719](https://github.com/prettier/prettier/pull/20719) by [@ritvij-saxena](https://github.com/ritvij-saxena))\r\n\r\n🔗 [Changelog](https://github.com/prettier/prettier/blob/3.10.3/CHANGELOG.md#3103)",
   "reactions": {
     "url": "https://api.github.com/repos/prettier/prettier/releases/481048019/reactions",
-    "total_count": 4,
-    "+1": 3,
+    "total_count": 5,
+    "+1": 4,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
