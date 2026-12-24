@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.10.3` (2026-12-14)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 52,851 · **Forks**: 5,079 · **Open issues**: 7,432 · **Contributors**: 850
+- **Stars**: 52,852 · **Forks**: 5,075 · **Open issues**: 7,433 · **Contributors**: 850
 
 ## Totals (cumulative)
 
-- **Releases**: 152 · **Merged PRs**: 10708 · **Open PRs**: 399 · **Closed issues**: 6288 · **Open issues**: 1144 · **Commits**: 12292
+- **Releases**: 152 · **Merged PRs**: 10710 · **Open PRs**: 412 · **Closed issues**: 6288 · **Open issues**: 1145 · **Commits**: 12294
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 112 | 86 | 10 | 11 | 162 |
-| last60d | 2026-10-24 | 4 | 224 | 123 | 29 | 20 | 353 |
-| 90d | 2026-09-24 | 5 | 319 | 147 | 43 | 31 | 479 |
-| last180d | 2026-06-26 | 15 | 706 | 182 | 119 | 49 | 1038 |
-| 360d | 2025-12-28 | 20 | 1301 | 209 | 233 | 97 | 1834 |
-| last720d | 2025-01-02 | 32 | 2341 | 228 | 490 | 212 | 2604 |
+| 30d | 2026-11-24 | 2 | 113 | 95 | 9 | 10 | 165 |
+| last60d | 2026-10-25 | 4 | 225 | 136 | 28 | 21 | 356 |
+| 90d | 2026-09-25 | 5 | 321 | 160 | 43 | 32 | 482 |
+| last180d | 2026-06-27 | 14 | 701 | 195 | 119 | 50 | 1041 |
+| 360d | 2025-12-29 | 20 | 1294 | 222 | 232 | 97 | 1837 |
+| last720d | 2025-01-03 | 32 | 2343 | 241 | 489 | 212 | 2606 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:02:42Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:11:38Z._
