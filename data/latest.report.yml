@@ -2,12 +2,12 @@ about:
   description: "Prettier is an opinionated code formatter."
   license: MIT
   homepage: https://prettier.io
-  head: f02bd60
+  head: 7daf52e
   archived: false
   latestVersion: "3.10.3"
   latestRelease: "3.10.3"
   latestPrerelease: "4.0.0-alpha.3"
-  collectedAt: 2026-12-24T07:10:54Z
+  collectedAt: 2026-12-25T06:59:17Z
 timeline:
   created: 2016-11-29
   lastCommit: 2026-12-24
@@ -15,83 +15,83 @@ timeline:
   lastRelease: 2026-12-14
   lastPrerelease: 2023-12-01
 popularity:
-  star: 52852
-  watcher: 478
-  fork: 5075
+  star: 52854
+  watcher: 475
+  fork: 5079
   release: 152
   contributor: 850
-  pullRequest: 12987
-  issue: 7433
+  pullRequest: 12995
+  issue: 7434
 language:
-  JavaScript: 1808082
+  JavaScript: 1808044
   CSS: 16327
   Vue: 4172
   HTML: 2754
   MDX: 2185
   Shell: 519
-totalBytes: 1834039
+totalBytes: 1834001
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 2
-    mergedPR: 113
-    openPR: 95
-    closedIssue: 9
-    openIssue: 10
-    commit: 165
+    mergedPR: 110
+    openPR: 91
+    closedIssue: 10
+    openIssue: 9
+    commit: 170
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 4
-    mergedPR: 225
-    openPR: 136
-    closedIssue: 28
+    mergedPR: 228
+    openPR: 138
+    closedIssue: 29
     openIssue: 21
-    commit: 356
+    commit: 361
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 5
-    mergedPR: 321
-    openPR: 160
-    closedIssue: 43
+    mergedPR: 324
+    openPR: 164
+    closedIssue: 44
     openIssue: 32
-    commit: 482
+    commit: 487
   last180d:
-    since: 2026-06-27
-    release: 14
-    mergedPR: 701
-    openPR: 195
+    since: 2026-06-28
+    release: 12
+    mergedPR: 702
+    openPR: 199
     closedIssue: 119
-    openIssue: 50
-    commit: 1041
+    openIssue: 49
+    commit: 1046
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 20
-    mergedPR: 1294
-    openPR: 222
-    closedIssue: 232
+    mergedPR: 1287
+    openPR: 226
+    closedIssue: 233
     openIssue: 97
-    commit: 1837
+    commit: 1842
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 32
-    mergedPR: 2343
-    openPR: 241
-    closedIssue: 489
-    openIssue: 212
-    commit: 2606
+    mergedPR: 2346
+    openPR: 245
+    closedIssue: 491
+    openIssue: 211
+    commit: 2608
 total:
   release: 152
-  mergedPR: 10710
-  openPR: 412
-  closedIssue: 6288
-  openIssue: 1145
-  commit: 12294
+  mergedPR: 10713
+  openPR: 415
+  closedIssue: 6290
+  openIssue: 1144
+  commit: 12297
 ---
 path: /home/runner/.x-repo/github.com/prettier/prettier
-collectedAt: 2026-12-24T07:11:15Z
+collectedAt: 2026-12-25T06:59:40Z
 loc:
   JavaScript:
-    code: 119952
+    code: 119951
     comments: 14346
     blanks: 17706
     files: 5365
@@ -181,7 +181,7 @@ loc:
     blanks: 0
     files: 2
 total:
-  code: 165648
+  code: 165647
   comments: 51819
   blanks: 37293
   files: 8002
