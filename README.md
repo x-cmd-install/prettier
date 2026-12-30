@@ -43,26 +43,37 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.10.3` (2026-12-14)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 52,880 · **Forks**: 5,111 · **Open issues**: 7,438 · **Contributors**: 855
+- **Stars**: 52,879 · **Forks**: 5,113 · **Open issues**: 7,439 · **Contributors**: 855
 
 ## Totals (cumulative)
 
-- **Releases**: 152 · **Merged PRs**: 10725 · **Open PRs**: 443 · **Closed issues**: 6294 · **Open issues**: 1144 · **Commits**: 12309
+- **Releases**: 152 · **Merged PRs**: 10726 · **Open PRs**: 454 · **Closed issues**: 6294 · **Open issues**: 1145 · **Commits**: 12310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 113 | 113 | 10 | 11 | 147 |
-| last60d | 2026-10-30 | 4 | 226 | 157 | 29 | 22 | 342 |
-| 90d | 2026-09-30 | 5 | 328 | 189 | 35 | 29 | 486 |
-| last180d | 2026-07-02 | 10 | 696 | 227 | 107 | 50 | 1036 |
-| 360d | 2026-01-03 | 20 | 1296 | 254 | 232 | 100 | 1844 |
-| last720d | 2025-01-08 | 32 | 2341 | 274 | 491 | 211 | 2619 |
+| 30d | 2026-11-30 | 2 | 110 | 121 | 10 | 12 | 149 |
+| last60d | 2026-10-31 | 4 | 226 | 167 | 28 | 23 | 344 |
+| 90d | 2026-10-01 | 5 | 322 | 199 | 35 | 29 | 488 |
+| last180d | 2026-07-03 | 10 | 697 | 237 | 107 | 50 | 1038 |
+| 360d | 2026-01-04 | 20 | 1296 | 264 | 231 | 101 | 1846 |
+| last720d | 2025-01-09 | 32 | 2340 | 285 | 491 | 212 | 2607 |
+
+## Distribution status
+
+Reported by **30** distros on [repology.org](https://repology.org/project/prettier). **5** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `3.8.1` | ⚠️ outdated |
+| Homebrew | `3.10.3` | ✅ latest |
+| Nix unstable | `3.10.3` | ✅ latest |
+| Alpine edge | `3.8.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +84,4 @@ Install metadata for prettier lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:08:00Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:31Z._
