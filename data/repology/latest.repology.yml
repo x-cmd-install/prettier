@@ -1,55 +1,4 @@
-- repo: nix_stable_25_05
-  srcname: nodePackages.prettier
-  visiblename: prettier
-  version: 3.5.3
-  origversion: null
-  status: outdated
-  summary: Prettier is an opinionated code formatter
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - nodePackages
-- repo: nix_stable_25_05
-  srcname: nodePackages_latest.prettier
-  visiblename: prettier
-  version: 3.5.3
-  origversion: null
-  status: outdated
-  summary: Prettier is an opinionated code formatter
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - nodePackages_latest
-- repo: nix_stable_25_11
-  srcname: prettier
-  visiblename: prettier
-  version: 3.6.2
-  origversion: null
-  status: outdated
-  summary: Code formatter
-  maintainers:
-    - victor@engmark.name
-    - s0ands0@digital-mercenaries.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: nodePackages.prettier
-  visiblename: prettier
-  version: 3.3.3
-  origversion: null
-  status: outdated
-  summary: Prettier is an opinionated code formatter
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - nodePackages
-- repo: arch
+- repo: manjaro_stable
   subrepo: extra
   srcname: prettier
   binname: prettier
@@ -60,13 +9,28 @@
   summary: An opinionated code formatter
   licenses:
     - MIT
-- repo: homebrew
+- repo: manjaro_testing
+  subrepo: extra
   srcname: prettier
+  binname: prettier
   visiblename: prettier
-  version: 3.10.3
-  origversion: null
-  status: newest
-  summary: Code formatter for JavaScript, CSS, JSON, GraphQL, Markdown, YAML
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: outdated
+  summary: An opinionated code formatter
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: prettier
+  binname: prettier
+  visiblename: prettier
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: outdated
+  summary: An opinionated code formatter
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: prettier
@@ -132,19 +96,6 @@
     - achill@achill.org
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: nodePackages_latest.prettier
-  visiblename: prettier
-  version: 3.3.3
-  origversion: null
-  status: outdated
-  summary: Prettier is an opinionated code formatter
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - nodePackages_latest
 - repo: alpine_3_25
   subrepo: community
   srcname: prettier
@@ -199,6 +150,24 @@
     - MIT
   categories:
     - Development/Tools
+- repo: arch
+  subrepo: extra
+  srcname: prettier
+  binname: prettier
+  visiblename: prettier
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: outdated
+  summary: An opinionated code formatter
+  licenses:
+    - MIT
+- repo: homebrew
+  srcname: prettier
+  visiblename: prettier
+  version: 3.10.3
+  origversion: null
+  status: newest
+  summary: Code formatter for JavaScript, CSS, JSON, GraphQL, Markdown, YAML
 - repo: homebrew
   srcname: prettier
   visiblename: prettier
@@ -206,39 +175,6 @@
   origversion: null
   status: rolling
   summary: Code formatter for JavaScript, CSS, JSON, GraphQL, Markdown, YAML
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: prettier
-  binname: prettier
-  visiblename: prettier
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: outdated
-  summary: An opinionated code formatter
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: prettier
-  binname: prettier
-  visiblename: prettier
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: outdated
-  summary: An opinionated code formatter
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: prettier
-  binname: prettier
-  visiblename: prettier
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: outdated
-  summary: An opinionated code formatter
-  licenses:
-    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-prettier
   binname: mingw-w64-clang-x86_64-prettier
@@ -295,6 +231,70 @@
     - MIT
   categories:
     - nodePackages_latest
+- repo: nix_stable_24_11
+  srcname: nodePackages.prettier
+  visiblename: prettier
+  version: 3.3.3
+  origversion: null
+  status: outdated
+  summary: Prettier is an opinionated code formatter
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - nodePackages
+- repo: nix_stable_24_11
+  srcname: nodePackages_latest.prettier
+  visiblename: prettier
+  version: 3.3.3
+  origversion: null
+  status: outdated
+  summary: Prettier is an opinionated code formatter
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - nodePackages_latest
+- repo: nix_stable_25_05
+  srcname: nodePackages.prettier
+  visiblename: prettier
+  version: 3.5.3
+  origversion: null
+  status: outdated
+  summary: Prettier is an opinionated code formatter
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - nodePackages
+- repo: nix_stable_25_05
+  srcname: nodePackages_latest.prettier
+  visiblename: prettier
+  version: 3.5.3
+  origversion: null
+  status: outdated
+  summary: Prettier is an opinionated code formatter
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - nodePackages_latest
+- repo: nix_stable_25_11
+  srcname: prettier
+  visiblename: prettier
+  version: 3.6.2
+  origversion: null
+  status: outdated
+  summary: Code formatter
+  maintainers:
+    - victor@engmark.name
+    - s0ands0@digital-mercenaries.com
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: prettier
   visiblename: prettier
@@ -322,9 +322,9 @@
 - repo: nix_unstable
   srcname: prettier
   visiblename: prettier
-  version: 3.10.1
+  version: 3.10.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Code formatter
   maintainers:
     - victor@engmark.name
